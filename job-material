@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Application Materials | Manuel Martinez</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <nav>
+        <a href="index.html" class="brand">Manuel Martinez</a>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Me</a></li>
+          <li><a href="job-materials.html" class="active">Job Materials</a></li>
+          <li><a href="instructions.html">Instructions</a></li>
+          <li><a href="proposal.html">Proposal</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Job Application Materials</h1>
+        <div class="lead">Manuel Martinez — Targeted Resume, Cover Letter, and Position Analysis</div>
+        <p>
+          Complete application packet tailored for an undergraduate software engineering internship position, demonstrating audience adaptation, conciseness, and visual hierarchy.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="reflection-block">
+          <div class="reflection-section">
+            <h2>Assignment Overview</h2>
+            <p>
+              For Project #1 in ENC 3241 (Technical Writing), I was tasked with selecting an authentic job or internship posting aligned with my career goals and producing a complete, employer-ready application package. The assignment required three distinct documents: the target job posting analysis, a tailored technical resume, and a persuasive, single-page cover letter designed to pass both applicant tracking systems and technical hiring managers.
+            </p>
+          </div>
+
+          <div class="reflection-section">
+            <h2>My Approach</h2>
+            <p>
+              I targeted an undergraduate software engineering role modeled on the Lockheed Martin College Work Experience Program (CWEP) in Orlando, which emphasizes C/C++ programming, Linux familiarity, debugging, and teamwork. To align my background with the posting's qualifications, I inventoried my upper-level Computer Science coursework—including Computer Science I (COP 3502), Security in Computing (CIS 3360), and Computer Architecture—and highlighted concrete technical deliverables such as implementing a Hill cipher in C, auditing memory with Valgrind, and debugging on remote Linux clusters.
+            </p>
+          </div>
+
+          <div class="reflection-section">
+            <h2>Revisions Implemented</h2>
+            <p>
+              Following instructor feedback on my initial draft, I executed major structural and stylistic revisions across both the resume and cover letter. On my resume, I replaced dense narrative paragraphs with scannable, leveled section headings, crisp bullet points led by action verbs, and clear visual alignment so recruiters can locate technical skills and coursework within seconds. On my cover letter, I restructured the header block to follow formal business correspondence conventions (placing my street address at the top without repeating my name or email, followed by the date and recipient address), added an explicit thesis statement in the opening paragraph, and tightened wordy sentences so the entire letter fits cleanly onto a single page.
+            </p>
+          </div>
+        </div>
+
+        <!-- Document 1: Revised Resume -->
+        <div class="document-viewer-card">
+          <div class="viewer-header">
+            <h2>1. Revised Technical Resume</h2>
+            <a href="documents/resume.pdf" target="_blank" rel="noopener" class="btn-outline">Open Resume in New Window</a>
+          </div>
+          <iframe src="documents/resume.pdf" class="pdf-frame" title="Manuel Martinez Revised Resume"></iframe>
+        </div>
+
+        <!-- Document 2: Revised Cover Letter -->
+        <div class="document-viewer-card">
+          <div class="viewer-header">
+            <h2>2. Revised Cover Letter</h2>
+            <a href="documents/cover-letter.pdf" target="_blank" rel="noopener" class="btn-outline">Open Cover Letter in New Window</a>
+          </div>
+          <iframe src="documents/cover-letter.pdf" class="pdf-frame" title="Manuel Martinez Revised Cover Letter"></iframe>
+        </div>
+
+        <!-- Document 3: Job Posting / Analysis -->
+        <div class="document-viewer-card">
+          <div class="viewer-header">
+            <h2>3. Target Job Posting &amp; Analysis</h2>
+            <a href="documents/job-posting.pdf" target="_blank" rel="noopener" class="btn-outline">Open Job Posting in New Window</a>
+          </div>
+          <iframe src="documents/job-posting.pdf" class="pdf-frame" title="Target Job Posting Analysis"></iframe>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Manuel Martinez | B.S. in Computer Science, University of Central Florida</p>
+    </div>
+  </footer>
+
+</body>
+</html>
